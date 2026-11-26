@@ -1,1 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비밀의 미술관</title>
+<style>
+body {
+  background: #151515;
+  color: #e8d5a5;
+  text-align: center;
+  font-family: sans-serif;
+  padding: 40px 15px;
+}
+h1 {
+  font-size: 45px;
+  color: gold;
+}
+button {
+  background: darkred;
+  color: white;
+  padding: 20px 35px;
+  font-size: 23px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.warning {
+  background: gold;
+  color: black;
+  padding: 15px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
 
+<div class="warning">⚠ 출입 금지 · 수사 중 ⚠</div>
+
+<p>CASE FILE No.0001</p>
+<h1>비밀의 미술관</h1>
+<p>명화 감상 방탈출</p>
+
+<p>제한 시간 40분 | 전시실 8개</p>
+
+<button onclick="start()">🔦 사건 현장 들어가기</button>
+
+<script>
+function start() {
+  document.body.innerHTML = `
+  <h1>사건 개요</h1>
+  <p>정체불명의 괴도가 미술관에 침입했다!</p>
+  <p>사라진 열쇠 8개를 찾아라.</p>
+  <p>제한 시간은 40분이다.</p>
+  <p>❤️❤️❤️</p>
+  <h2>ROOM 1. 수상한 미소</h2>
+  <p>첫 번째 전시실 준비 중</p>
+  `;
+}
+</script>
+
+</body>
+</html>
